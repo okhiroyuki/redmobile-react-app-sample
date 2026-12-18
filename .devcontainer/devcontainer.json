@@ -3,7 +3,7 @@
 {
 	"name": "Node.js & TypeScript",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-	"image": "mcr.microsoft.com/devcontainers/typescript-node:4-20",
+	"image": "mcr.microsoft.com/devcontainers/typescript-node:5-26@sha256:fa6520fb01b8971e78312715c39672e7299f6abdb040e4b444b42ea0b7cd44d9",
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
